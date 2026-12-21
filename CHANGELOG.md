@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Dev toolchain updated to clear `npm audit` advisories in vite, cross-spawn, parse5, @azure/msal-node, qs
+  and semver, and in the minimatch used by eslint and typescript-eslint. Only `package-lock.json` changes; the
+  packaged extension is unaffected.
+
 ## [1.3.0] - 2026-10-26
 
 ### Performance
